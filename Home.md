@@ -17,11 +17,14 @@ https://developer.android.com/training/testing/fundamentals
 
 
 Todo:
- - add a getting started page
- - add sources for MCU and app
+ - Add a getting started page
+ - Add sources for MCU and app
  - Make issues and tasks
- - add important documents here
- - update website
+ - Add important documents here
+ - Update website
+ - Udd research and important files in the drive folder.
+ - Add a style guide.
+ - Add git/github learning resources.
 
 
 Put this in a better location later:

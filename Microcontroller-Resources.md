@@ -8,22 +8,21 @@ Datasheet: https://www.st.com/resource/en/datasheet/stm32wb55cc.pdf
 
 Documentation: https://www.st.com/en/microcontrollers-microprocessors/stm32wb-series.html#documentation
 
-Evaluation Board:
-https://www.st.com/en/evaluation-tools/p-nucleo-wb55.html
+Low Power Application notes: https://www.st.com/resource/en/application_note/dm00429003-stm32wb-series-microcontrollers-ultralowpower-features-overview-stmicroelectronics.pdf
 
-User Manual for Evaluation Board:
-https://www.st.com/resource/en/user_manual/dm00517423-bluetooth-low-energy-and-802154-nucleo-pack-based-on-stm32wb-series-microcontrollers-stmicroelectronics.pdf
+Evaluation Board: https://www.st.com/en/evaluation-tools/p-nucleo-wb55.html
 
+User Manual for Evaluation Board: https://www.st.com/resource/en/user_manual/dm00517423-bluetooth-low-energy-and-802154-nucleo-pack-based-on-stm32wb-series-microcontrollers-stmicroelectronics.pdf
 
-Training (Look for STM32WB specific resources):
-https://www.st.com/content/st_com/en/support/learning/stm32-education.html
+Youtube Tutorial from ST: https://www.youtube.com/playlist?list=PLnMKNibPkDnG9JRe2fbOOpVpWY7E4WbJ-
 
+Training (Look for STM32WB specific resources): https://www.st.com/content/st_com/en/support/learning/stm32-education.html
 
-Programmer for MCU (not necessary but can be helpful):
-https://www.st.com/content/st_com/en/products/development-tools/hardware-development-tools/hardware-development-tools-for-stm32/stlink-v3set.html
+Online Courses: https://www.st.com/content/st_com/en/support/learning/stm32-education/stm32-moocs.html
 
-Expansion Board for measuring power consumption:
-https://www.st.com/en/evaluation-tools/x-nucleo-lpm01a.html
+Programmer for MCU (not necessary but can be helpful): https://www.st.com/content/st_com/en/products/development-tools/hardware-development-tools/hardware-development-tools-for-stm32/stlink-v3set.html
+
+Expansion Board for measuring power consumption: https://www.st.com/en/evaluation-tools/x-nucleo-lpm01a.html
 
 Reference Manual: https://www.st.com/resource/en/reference_manual/dm00318631-multiprotocol-wireless-32bit-mcu-armbased-cortexm4-with-fpu-bluetooth-lowenergy-and-802154-radio-solution-stmicroelectronics.pdf
 
